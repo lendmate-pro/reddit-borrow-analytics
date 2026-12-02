@@ -1,38 +1,34 @@
 {
-  "generated_at": "2026-12-01T01:46:00Z",
-  "headline": "23 loans worth $6,786 quietly defaulted in a single day, pushing the overdue book to $798,597 (25.7% of all-time lending) as its growth rate accelerates to 6.4% a week.",
+  "generated_at": "2026-12-02T01:46:16Z",
+  "headline": "The overdue pile's growth just slammed on the brakes -- only $2,250 across 11 loans defaulted in the last 24 hours, less than half the $5,626 added the day before, even as the total hit $800,847 (25.7% of all-time lending).",
   "insights": [
     {
-      "title": "Overdue book's growth keeps accelerating",
-      "body": "The unpaid-past-term pile hit $798,597 across 2,090 loans -- 25.7% of every dollar ever lent -- after growing 6.4% in the trailing week, up from the 6.0% weekly growth reported a day earlier. In just the last 24 hours it added $5,626 and 18 freshly overdue loans."
+      "title": "Overdue growth suddenly decelerates",
+      "body": "Only $2,250 across 11 loans crossed into default in the past 24 hours, down sharply from the $5,626 added a day earlier. The overdue book still grew to $800,847 (2,101 loans, 25.7% of all-time lending), and its trailing-week growth rate eased to 5.4%, down from the 6.4% reported yesterday."
     },
     {
-      "title": "23 loans defaulted in a single day",
-      "body": "23 loans worth $6,786 combined quietly crossed their due date unpaid in the past 24 hours alone, led by BCboneless's $1,500 loan to ares7 and NC_Detail's $820 loan to Adviceseeker97. Nearly all were October/November originations finally coming due."
+      "title": "Fourth straight weekly volume drop",
+      "body": "$35,286 moved across 110 loans this week, down from $40,232, $43,495 and $49,578 in the three weeks before -- a fourth consecutive weekly decline and a 28.8% slide from that recent peak. New-loan fees held essentially flat at 20.3%."
     },
     {
-      "title": "Default rate climb is flattening out",
-      "body": "Matured October/November loans are defaulting at 69.6% (665 of 956), barely up from 69.5% a day earlier -- a sharp deceleration after the rate jumped from 66.7% to 69.5% over the prior week. The dollar damage keeps accelerating even as the rate itself levels off."
+      "title": "Oct/Nov default rate resumes climbing",
+      "body": "69.9% of matured October/November loans have now defaulted (676 of 967), back above the 69.6% reported a day ago after a brief one-day plateau. Every one of the 9 matured loans from the newest weekly cohort has defaulted so far, though that sample is still tiny."
     },
     {
-      "title": "Weekly volume: third straight drop",
-      "body": "$36,536 moved across 113 loans this week (avg $323), down from $38,682 last week and down 32.2% from the $53,930 peak three weeks ago. Average fee on new loans held essentially flat at 19.7%, same as last week."
+      "title": "Capital-to-demand gap keeps widening",
+      "body": "Just one new lender (JKMasterminds) showed up this week against 19 new borrowers, worse than the 14-to-1 ratio seen a day earlier. Fresh borrowing demand is outpacing fresh lending capital by a growing margin."
     },
     {
-      "title": "Lending market keeps concentrating",
-      "body": "The top 5 lenders -- BCboneless ($532,307), asiandaydreamer ($365,253), 10thGroupA ($323,298), NC_Detail ($211,544) and FlashyRaisin9345 ($172,322) -- still control 51.7% of the $3,105,259 ever lent across just 184 lenders. Only 1 new lender showed up this week against 14 new borrowers; fresh capital isn't keeping pace with fresh demand."
+      "title": "Top 5 lenders still control half the market",
+      "body": "BCboneless ($533,007), asiandaydreamer ($365,253), 10thGroupA ($323,298), NC_Detail ($211,544) and FlashyRaisin9345 ($172,322) hold 51.6% of the $3,110,139 ever lent across 184 lenders -- essentially unchanged from 51.7% yesterday."
     },
     {
-      "title": "A notably quiet 24 hours",
-      "body": "Just $3,871 moved across 13 new loans in the past day, and none topped $621 -- a sharp pullback from the $1,800 and $1,525 loans 10thGroupA wrote earlier in the week. Kawdo, BCboneless and NC_Detail wrote most of the trickle."
+      "title": "Risk pricing gap still hasn't closed",
+      "body": "Unpaid loans carry an average fee of 21.8% versus 20.4% for repaid ones, a 1.4-point spread that has sat still for days. Lenders still aren't pricing in extra risk despite the default rate roughly quadrupling since September."
     },
     {
-      "title": "Serial defaulter AffectionateFun4298 goes quiet",
-      "body": "No new loans were extended to AffectionateFun4298 in the last 24 hours -- a rare pause for a borrower who's taken 55 loans worth $1,282 from just three lenders since February. $742 (57.9%) of that remains unpaid, including all 10 loans taken in the past 30 days."
-    },
-    {
-      "title": "Risk pricing gap still isn't moving",
-      "body": "Unpaid loans carry an average fee of 21.8% versus 20.4% for repaid ones -- a 1.4-point spread that's barely budged in days. Lenders still aren't charging meaningfully more to compensate for a default rate that's nearly quadrupled since September (17.9% baseline before October)."
+      "title": "AffectionateFun4298's pause stretches past 10 days",
+      "body": "The subreddit's busiest borrower (55 loans, 57.9% still unpaid) hasn't taken a new loan since Nov 21 -- now a 10-day gap, longer than any stretch since a 19.6-day lull back in October."
     }
   ]
 }
