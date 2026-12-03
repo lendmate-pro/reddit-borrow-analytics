@@ -1,7 +1,7 @@
 {
-  "checked_utc": 1796311044,
+  "checked_utc": 1796314647,
   "ok": false,
   "reasons": [
-    "Only 6 loans in the last 24 hours, against a typical 24 a day."
+    "Only 5 loans in the last 24 hours, against a typical 23 a day."
   ]
 }
