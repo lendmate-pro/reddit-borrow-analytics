@@ -1,34 +1,38 @@
 {
-  "generated_at": "2026-12-03T01:47:16Z",
-  "headline": "Defaults just re-accelerated -- $4,550 across 19 loans tipped into default in the last 24 hours, nearly double the day before, snapping yesterday's brief slowdown and pushing the all-time overdue book to $802,497 (25.8% of everything ever lent).",
+  "generated_at": "2026-12-04T01:45:58Z",
+  "headline": "The freshest matured Oct/Nov loans just defaulted at a 100% rate (27 of 27), up from 40% yesterday, as the broader default wave re-accelerated too -- $11,140 across 31 loans tipped into default in the last 24 hours, pushing the overdue book to $813,617 (26.1% of everything ever lent).",
   "insights": [
     {
-      "title": "Overdue growth re-accelerates after one-day lull",
-      "body": "$4,550 across 19 loans crossed into default in the past 24 hours, almost double the $2,340 added the day before -- yesterday's slowdown was a blip, not a turn. The overdue book now sits at $802,497 (2,109 loans, 25.8% of all-time lending), with trailing-week growth ticking back up to 5.5%."
+      "title": "Freshest matured cohort defaults at 100%",
+      "body": "Every one of the 27 Oct/Nov loans that matured in the last 24 hours is still unpaid -- a 100% default rate, spread across 13 different lenders, not one bad actor. That's up from 6-of-15 (40%) yesterday and is the starkest single-day swing in this cohort metric so far."
     },
     {
-      "title": "Weekly volume hits its lowest point since late October",
-      "body": "Just $32,758 moved across 104 loans this week, down 24.7% from $43,482 (137 loans) the week before. That's the slowest week since lending activity resumed in late October, when weekly totals ran as high as $83,701."
+      "title": "Default wave re-accelerates for a second straight day",
+      "body": "$11,140 across 31 loans crossed into default in the past 24 hours, more than double the $4,550 (19 loans) added the day before, which itself had doubled the day before that. The overdue book now totals $813,617 across 2,139 loans, 26.1% of all-time lending, up from 25.8% yesterday."
     },
     {
-      "title": "Oct/Nov default rate ticks down for the first time in days",
-      "body": "69.5% of matured October/November loans have now defaulted (682 of 982), down from 69.9% a day ago. Only 6 of the 15 freshly-matured loans in that window went bad -- a 40% rate, well below the cohort average, pulling the overall figure down slightly."
+      "title": "Oct/Nov default rate sets a new high",
+      "body": "70.3% of matured October/November loans have now defaulted (709 of 1,009), up from 69.5% a day ago and the highest reading yet for this cohort -- reversing yesterday's one-day dip."
     },
     {
-      "title": "Same lender count, wildly different playbooks",
-      "body": "BCboneless runs the biggest book by loan count (1,461 loans) averaging $365 each, but NoPersimmon7434 (764 loans) and Kawdo (655 loans) play a totally different game -- high-frequency, small-ticket lending averaging just $183-185 per loan."
+      "title": "Borrower-side new-entrant freeze finally cracks",
+      "body": "Bojan1999 became the first brand-new borrower name to appear in 24 hours after yesterday's report of a complete freeze on both sides. The lending side stays frozen, though -- still just one new lender (JKMasterminds) all week."
     },
     {
-      "title": "New-entrant freeze: zero fresh names in 24 hours",
-      "body": "The lender/borrower mix hasn't moved at all since yesterday -- still exactly one new lender (JKMasterminds) against 19 new borrowers this week, with no brand-new username on either side showing up in the last day."
+      "title": "Weekly volume ticks up off its two-month low",
+      "body": "$36,703 moved across 115 loans in the last 7 days, up 12.1% from the $32,758 (104 loans) reported as the slowest week since October. Still well below the $40,900-$47,800 range seen three and four weeks ago -- too early to call it a turn."
     },
     {
-      "title": "AffectionateFun4298's dry spell stretches to 11 days",
-      "body": "The subreddit's busiest borrower (55 loans, 45.5% still unpaid) hasn't taken a new loan since Nov 21, now an 11.2-day gap. Still short of the 19.6- and 31.2-day lulls earlier this year, but the longest active stretch since then."
+      "title": "Two lenders, two very different books",
+      "body": "BCboneless leads on both fronts (1,463 loans, $534,707 total, $365 average), but asiandaydreamer is the real second act -- 935 loans worth $367,823, nosing out 10thGroupA ($324,930) for the #2 principal slot despite rarely getting named in daily recaps."
     },
     {
-      "title": "Risk pricing gap holds steady",
-      "body": "Unpaid loans still carry a higher average fee than repaid ones -- 21.8% versus 20.4%, a 1.4-point spread unchanged from yesterday. Lenders continue not to price in the extra default risk that's been climbing for months."
+      "title": "AffectionateFun4298's dry spell now 12.3 days",
+      "body": "The subreddit's busiest borrower (55 loans, 45.5% still unpaid) hasn't taken a new loan since Nov 21 -- the gap has grown another full day since yesterday's 11.2-day reading, still the longest active stretch since the 19.6- and 31.2-day lulls earlier this year."
+    },
+    {
+      "title": "Comment-flagged defaults cluster on one lender",
+      "body": "Of 587 unpaid-loan flags spotted in comments, NoPersimmon7434 is named as the unpaid lender 48 times -- more than any other, about 6.3% of their 764 recorded loans, versus 31 flags (6.2%) for the next-closest, 10thGroupA."
     }
   ]
 }
