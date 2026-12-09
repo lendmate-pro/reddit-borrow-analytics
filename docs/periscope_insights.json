@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-08T01:43:14Z",
-  "headline": "Every loan that matured in the last 24 hours defaulted (14 of 14) -- the second straight day at a 100% fresh-default rate -- even as a brand-new lender just ended the subreddit's 9-day lending drought.",
+  "generated_at": "2026-12-09T01:46:28Z",
+  "headline": "The trailing-7-day default rate just hit a fresh high of 90.5% (105 of 116), and every one of the 17 loans due in the last 24 hours went unpaid -- the worst stretch the data has shown yet.",
   "insights": [
     {
-      "title": "Fresh defaults go 2-for-2 at 100%",
-      "body": "All 14 loans that came due in the last 24 hours went unpaid -- the second consecutive day with a perfect 100% default rate on freshly matured loans (10 of 10 the day before). Over the trailing 7 days the rate sits at 88.4% (99 of 112), versus 82.0% (109 of 133) the week before."
+      "title": "Default rate hits a new high: 90.5%",
+      "body": "All 17 loans that matured in the last 24 hours went unpaid (100%), and the trailing 7-day default rate climbed to 90.5% (105 of 116) from 84.4% (103 of 122) the week before -- up again from the 88.4% posted in yesterday's reading. Three straight daily readings now show the rate accelerating, not just holding at an elevated level."
     },
     {
-      "title": "9-day lender drought finally breaks",
-      "body": "Technical_Chain_8807 just became the subreddit's newest lender, debuting 1.1 days ago with a $1,000 loan to scyronide on a 7-day term -- the first new lender in 9 days and only the 1 new lender to appear in the trailing week. Borrowers keep arriving faster: 12 new borrowers showed up in the same window."
+      "title": "Overdue book sets yet another dollar record",
+      "body": "$831,312 across 2,198 loans is now sitting overdue -- 26.3% of the $3,154,991 ever lent -- edging past yesterday's $826,717 across 2,182 loans (26.2%). The overdue share hasn't had a single down day in weeks."
     },
     {
-      "title": "Overdue book sets another dollar record",
-      "body": "$826,717 across 2,182 loans -- 26.2% of the $3,149,811 ever lent -- is now sitting overdue, edging past yesterday's $824,432 across 2,169 loans. The overdue share has been grinding upward for weeks without a single down day."
+      "title": "Loans get fewer but much bigger this week",
+      "body": "$43,837 moved across 108 loans in the trailing week, up 20.8% from $36,301 (117 loans) the week before -- but average loan size jumped 30.8%, from $310 to $406. Average fees eased further too, down to 18.2% from 20.3%, suggesting bigger, cheaper loans are driving the growth rather than more borrowers."
     },
     {
-      "title": "Weekly volume jumps 17.8%, loans keep shrinking",
-      "body": "$43,852 moved across 118 loans in the trailing week, up 17.8% from $37,236 (119 loans) the week before. But loan size is compressing: median duration dropped to 10 days from 13, and the average fee eased to 18.6% from 19.7%."
+      "title": "A 'defaulted' loan from yesterday just got repaid",
+      "body": "Of the 14 loans yesterday's report flagged as a clean 14-for-14 default sweep, one has since flipped: SuperSecretSpare's $85 loan to GalacticLair, due Dec 7, 2026, is now marked repaid. A reminder that today's 100% default reading on fresh loans isn't necessarily final either."
     },
     {
-      "title": "AffectionateFun4298 enters rare drought territory",
-      "body": "The subreddit's busiest borrower (55 loans) hasn't taken a new one in 16.3 days -- and climbing. That's already their 3rd-longest gap on record, trailing only their 19.6-day and 31.2-day all-time droughts."
+      "title": "AffectionateFun4298's drought closes in on 2nd place",
+      "body": "The subreddit's busiest borrower (55 loans) hasn't taken a new loan in 17.3 days and counting -- still their 3rd-longest gap on record, but now just 2.3 days from overtaking their 19.6-day drought for 2nd place. Only their all-time 31.2-day gap would remain ahead of it."
     },
     {
-      "title": "Flag cluster stays quiet for a second day",
-      "body": "Zero new unpaid-loan flags landed in the last 24 hours, following yesterday's quiet spell -- though 10 flags still surfaced over the full trailing week. Career flag leaders keenanmcooper and flames_harden remain tied at 4 each, unchanged."
+      "title": "One lender behind 1 in 12 unpaid-loan flags ever",
+      "body": "nopersimmon7434 alone accounts for 50 of the 596 unpaid-loan flags ever logged (8.4%), nearly double the next-closest name, 10thgroupa (31). Meanwhile the flag pipeline itself has gone quiet: zero new flags landed on Dec 6, 7, or 8, extending into today as well."
     },
     {
-      "title": "Concentration holding steady",
-      "body": "The top 5 lenders -- led by BCboneless at $537,597 -- still account for 51.4% of all $3,149,811 ever lent, and 1,512 of 2,210 borrowers ever recorded (68.4%) have taken more than one loan. Both figures are essentially flat versus yesterday."
+      "title": "Concentration and repeat-borrowing stay put",
+      "body": "The top 5 lenders -- led by BCboneless at $537,897 -- still account for 51.4% of all $3,154,991 ever lent, and 68.5% of the 2,211 borrowers on record (1,514 of them) have taken more than one loan. Both figures are essentially unchanged from yesterday -- a rare quiet patch amid everything else moving."
     }
   ]
 }
