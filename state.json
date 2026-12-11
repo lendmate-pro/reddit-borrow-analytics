@@ -1,8 +1,8 @@
 {
-  "last_cursor": 1796948353,
-  "last_run_utc": "2026-12-11T00:19:31Z",
+  "last_cursor": 1796947309,
+  "last_run_utc": "2026-12-11T01:17:35Z",
   "health": {
-    "ok": false,
+    "ok": true,
     "last_alert_utc": 1796948243
   }
 }
