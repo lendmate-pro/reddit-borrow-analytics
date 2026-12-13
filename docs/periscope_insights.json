@@ -1,34 +1,38 @@
 {
-  "generated_at": "2026-12-12T01:36:13Z",
-  "headline": "AffectionateFun4298's borrowing drought has blown past its own 19.6-day runner-up record and is now 20.3 days deep, closing in on the 31.2-day all-time mark.",
+  "generated_at": "2026-12-13T01:34:44Z",
+  "headline": "H0mo_fuge is a top-10 lender by volume ($93,760 across 233 loans) yet only 10.7% of their matured loans ever get repaid -- a default rate 3.6x worse than every other big lender on the board.",
   "insights": [
     {
-      "title": "The predicted record just broke",
-      "body": "AffectionateFun4298 (55 loans, r/borrow's busiest borrower) hasn't taken a new loan since Nov 21 -- 20.3 days and counting, overtaking the 19.6-day 2nd-longest drought flagged yesterday. Only their all-time 31.2-day stretch stands ahead of it now, about 10.9 days off."
+      "title": "A top-10 lender who almost never gets paid",
+      "body": "H0mo_fuge has lent $93,760 to 56 different borrowers across 233 loans, making them the 9th-largest lender by volume -- but of their 206 matured loans, only 22 were repaid, an 89.3% default rate. Every other lender in the top 10 by volume repays between 69% and 92% of the time; H0mo_fuge is in a different universe entirely."
     },
     {
-      "title": "Default rate eases again, but still dwarfs history",
-      "body": "The trailing 7-day default rate slid to 85.2% (109 of 128 matured loans), down from 87.2% yesterday and 89.9% the day before -- three straight days of easing. Still, that's roughly 3.4x the all-time matured-loan default rate of just 24.7% (2,255 of 9,127), so recent cohorts remain far riskier than the historical norm."
+      "title": "The drought takes the all-time runner-up spot",
+      "body": "AffectionateFun4298 (55 loans on record) hasn't taken a new loan since Nov 21 -- 21.3 days and counting, now clear of the 19.6-day stretch flagged as the runner-up. Only their own 31.2-day all-time drought stands ahead, just 9.9 days off."
     },
     {
-      "title": "Growth engine cools off hard",
-      "body": "Weekly volume rose to $42,568 across 113 loans, up just 6.9% from $39,838/122 loans the week before -- a much softer gain than yesterday's +21.1% jump. The underlying story holds: average loan size climbed to $377 from $327 (+15.4%) while loan count fell, so it's still bigger bets, not more of them."
+      "title": "Default rate eases for a 4th straight day",
+      "body": "The trailing 7-day default rate fell to 82.6% (100 of 121 matured loans), down from 85.2% yesterday, 87.2% the day before, and 89.9% before that. Still, that's 3.3x the all-time matured-loan default rate of 24.7% (2,256 of 9,132), so recent cohorts remain far riskier than the historical norm."
     },
     {
-      "title": "Flag log goes quiet, except for one new name",
-      "body": "Just 2 new unpaid-comment flags landed since yesterday's 5-flag spike, both against sea-craft-4791 -- a lender barely on the radar until now, flagged twice in one sweep across two different borrowers and now at 7 all-time. Total flags: 604, up from 602."
+      "title": "Weekly volume actually shrinks",
+      "body": "This week's volume fell to $39,678 across 107 loans, down 6.3% from last week's $42,363 across 124 loans -- the growth that had been cooling has now reversed into an outright decline. Average loan size kept climbing regardless, up to $371 from $342 (+8.5%), so the fewer-but-bigger pattern holds even as overall activity contracts."
     },
     {
-      "title": "Overdue book keeps climbing, no relief yet",
-      "body": "$853,337 across 2,255 loans now sits overdue -- 26.9% of the $3,173,234 ever lent, up from $850,017 (26.8%) yesterday. It's been well over a week since this number had a down day."
+      "title": "Overdue book: 14+ days without a single down day",
+      "body": "$856,692 across the loan book now sits overdue -- 27.0% of the $3,178,739 ever lent, up from $852,912 (26.9%) yesterday. Checking back two weeks, the overdue total has risen every single day with no exception."
     },
     {
-      "title": "Borrowing got a little cheaper this week",
-      "body": "Loans in the trailing 7 days carried an average disclosed fee of 18.6% (median 18.8%), noticeably below the 20.8% all-time average. Only 76 of this week's 113 loans disclosed a rate at all, but the ones that did were consistently cheaper than the historical norm."
+      "title": "Flag log goes completely silent",
+      "body": "Zero new unpaid-comment flags landed in the last 24 hours, leaving the total parked at 604 -- unchanged from yesterday's count and the quietest stretch after a run of 5-flag and 2-flag spikes this week."
     },
     {
-      "title": "New borrowers keep arriving, new lenders don't",
-      "body": "Of the week's 111 distinct borrowers, 12 were first-timers -- but only one lender in all 113 loans had never lent before (Technical_Chain_8807). The borrowing side keeps churning in new faces while the lending side stays a tight, familiar club."
+      "title": "Ten lenders, two-thirds of all money ever lent",
+      "body": "Just 10 of r/borrow's 185 all-time lenders account for $2,172,171 of the $3,178,739 ever lent -- 68.3% of total volume concentrated in a handful of names, led by BCboneless at $539,172 alone."
+    },
+    {
+      "title": "This week's rates ran a touch cheaper",
+      "body": "Loans in the trailing 7 days carried an average disclosed fee of 18.9% (median 20.0%), slightly below the 20.8% all-time average (also median 20.0%). Only 71 of this week's 107 loans disclosed a rate at all, but the closed lending club keeps the median essentially unmoved."
     }
   ]
 }
