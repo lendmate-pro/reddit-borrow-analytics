@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-14T01:35:07Z",
-  "headline": "AngryCowArmy has put $16,000 into 27 loans across 23 borrowers since May and been repaid exactly zero times -- a flawless 0% repayment record nobody had flagged until now.",
+  "generated_at": "2026-12-15T01:32:43Z",
+  "headline": "hiddenscreen -- repaid just 4.0% of the time on 126 matured loans -- fired off two more loans three minutes apart on Dec 14, pushing its book to 160 loans with zero signs of slowing down.",
   "insights": [
     {
-      "title": "Zero for twenty-seven",
-      "body": "AngryCowArmy has lent $16,000 across 27 loans to 23 different borrowers since May 12, 2026, and not one has ever been repaid -- a clean 0% repayment rate with no exceptions. None of these loans show up in the comment-based unpaid-flags log either, so this pattern only surfaces from the repayment data itself."
+      "title": "hiddenscreen adds two more to the pile",
+      "body": "hiddenscreen now has 160 loans ($30,025) to 78 borrowers, with 121 of 126 matured loans never repaid (96.0% default). Two new loans landed just three minutes apart on Dec 14, 2026 -- $100 to xxpinkmist and $200 to Sufficient-Alfalfa20 -- so the lending hasn't paused for a day."
     },
     {
-      "title": "Still lending into a 96% default rate",
-      "body": "hiddenscreen has lent $29,925 across 159 loans to 77 borrowers and been repaid just 5 times ever (3.1%) -- yet they made another loan as recently as today, Dec 14, 2026. Nine separate comment flags already corroborate the pattern, more than any other lender in the unpaid-flags log."
+      "title": "Overdue book adds another $12,957 in a day",
+      "body": "$871,579 of the $3,188,009 ever lent (27.3%) now sits unpaid past its due date, up from $858,622 (27.0%) just one day ago. By this measure the total has not had a single down-day across the entire trailing 60-day window."
     },
     {
-      "title": "Default rate keeps easing, now a 6-day slide",
-      "body": "The trailing 7-day default rate has fallen every single day for the past six days, from 89.3% a week ago to 79.3% today (92 of 116 loans that matured in the past week). That's now the longest run of consecutive improvement seen in this tracker."
+      "title": "Weekly volume reverses back down",
+      "body": "This week's lending fell 5.5% to $40,408 across 114 loans, versus last week's $42,757 across 115 -- undoing the gentler 1.5% dip noted a day ago. Average loan size also slipped, from $372 to $354."
     },
     {
-      "title": "Overdue book: 19 days up, zero down days",
-      "body": "$858,622 of the $3,185,214 ever lent (27.0%) now sits overdue, and that total has risen every single day for at least 19 consecutive days without a single decline. The streak flagged yesterday just keeps extending."
+      "title": "Flag log now quiet for three straight days",
+      "body": "Zero new unpaid-comment flags have landed in over 74 hours, since Dec 11, 2026 -- extending the silence flagged over the past two days. The running total holds flat at 604."
     },
     {
-      "title": "Volume contraction is stabilizing",
-      "body": "This week's volume dipped only 1.5% to $41,328 across 114 loans, versus last week's $41,978 across 117 -- a much gentler decline than the 6.3% weekly drop reported yesterday. Average loan size still ticked up, from $359 to $363."
+      "title": "One borrower, 55 loans, barely half repaid",
+      "body": "AffectionateFun4298 has taken out 55 loans -- more than any other borrower on record -- totaling just $1,282, almost entirely from three lenders: NoPersimmon7434 (27 loans), SuperSecretSpare (20) and chiefwinamac (8). Only 30 of the 55 (54.5%) were repaid."
     },
     {
-      "title": "Flag log stays quiet for a 2nd day",
-      "body": "Zero new unpaid-comment flags have landed in 48 hours, extending the silence first noted yesterday -- the total holds at 604, after a week that saw days with 7, 5 and 2 new flags."
+      "title": "A 150% fee, on a $40 loan",
+      "body": "Of the 4,999 loans with a stated fee (51.1% of all loans), the average is 20.8%, but 48 charge over 50%. The steepest: Apprehensive-One-586 charged Clarkelthekat a 150.0% fee on a $40 loan back on Jul 8, 2026."
     },
     {
-      "title": "A new name on the default watchlist",
-      "body": "C3tepanda, the board's 13th-largest lender by volume ($56,844 across 122 loans), carries a 60.5% default rate on matured loans -- worse than every peer in the top 15 except H0mo_fuge (89.3%), and well above the 24.7% all-time average."
+      "title": "Three lenders, 39% of all money ever moved",
+      "body": "BCboneless ($540,832), asiandaydreamer ($369,038) and 10thGroupA ($330,630) together account for $1,240,500 -- 38.9% of the $3,188,009 lent across all 185 lenders on record. The top 10 alone cover 68.4%."
     }
   ]
 }
