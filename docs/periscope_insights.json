@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-16T01:34:45Z",
-  "headline": "A 90-hour silence in the unpaid-flag log just broke with a $50 flag against savarox, right as weekly lending volume's slide accelerated to -9.0%.",
+  "generated_at": "2026-12-17T01:35:15Z",
+  "headline": "Weekly lending volume's slide has accelerated three days straight -- from -5.5% to -9.0% to -22.3% -- now down to just $39,210 across 115 loans.",
   "insights": [
     {
-      "title": "Unpaid-flag silence streak snapped",
-      "body": "After more than 90 hours of quiet in the flag log -- stretching back to Dec 11, 2026 -- a new one landed on Dec 15, 2026: michaelskeptic flagged savarox over a $50 loan originally dated Sep 14, 2026. The running tally ticks up to 605."
+      "title": "Weekly volume's slide turns into a rout",
+      "body": "This week's lending fell 22.3% to $39,210 across 115 loans, down from $50,473 across 128 loans last week -- a sharp acceleration from the 9.0% dip flagged a day ago and 5.5% the day before that. Average loan size is down 13.5% week-over-week, from $394 to $341."
     },
     {
-      "title": "Weekly volume's slide picks up speed",
-      "body": "This week's lending fell 9.0% to $40,898 across 116 loans, versus last week's $44,962 across 112 -- a sharper drop than the 5.5% dip flagged a day ago. Average loan size is down 12.2% week-over-week, from $401 to $353."
+      "title": "Second new unpaid flag inside 48 hours",
+      "body": "weakartichokee flagged slendergonzalez over a $200 (GBP) loan dated Oct 11, 2026 -- landing just under 23 hours ago, barely a day after the 90-hour silence broke on Dec 15. The running tally ticks up to 606."
     },
     {
-      "title": "Three borrowers stacking loans across seven lenders",
-      "body": "jru1991 (20 loans, $3,225, 70.0% repaid), Successful_Warthog47 (27 loans, $3,590, 77.8% repaid) and Spinachsmoothies1997 (10 loans, $2,870, 60.0% repaid) have each pulled from seven different lenders -- the widest lender-spread of any borrower on record."
+      "title": "The real volume leader isn't a top-3 whale",
+      "body": "NoPersimmon7434 has quietly written 816 loans since February -- more than any other lender on record -- but at an average of just $192 across 249 borrowers, totaling only $156,499 lifetime. This week alone it logged 27 loans, 23.5% of everything written on the platform, while moving just $8,455."
     },
     {
-      "title": "Overdue pile keeps growing, but slower",
-      "body": "$876,129 of the $3,196,714 ever lent (27.4%) now sits unpaid past its due date, up from $871,579 (27.3%) a day ago -- a $4,550 increase, less than half the prior day's $12,957 jump."
+      "title": "Overdue pile keeps climbing",
+      "body": "$881,159 of the $3,202,429 ever lent (27.5%) now sits unpaid past its due date, up $5,030 from yesterday's $876,129 -- matching the prior day's pace almost exactly."
     },
     {
-      "title": "hiddenscreen's default rate holds near-total",
-      "body": "hiddenscreen's book grew to 162 loans ($30,375) across 80 borrowers, up from 160 a day ago. Of its 129 now-matured loans only 5 have ever been repaid, a 96.1% default rate essentially unchanged from 96.0% yesterday despite the continued lending."
+      "title": "179 loans from the 10,000 mark",
+      "body": "The ledger now holds 9,821 loans, with 22 more logged in the last 24 hours. At that pace, loan #10,000 should land in roughly 8 days."
     },
     {
-      "title": "Top three lenders still move 39% of all cash",
-      "body": "BCboneless ($543,182), asiandaydreamer ($369,638) and 10thGroupA ($331,630) together account for $1,244,450 -- 38.9% of the $3,196,714 lent across all 185 lenders on record. The top 10 alone cover 68.4%, unchanged from yesterday."
+      "title": "hiddenscreen's default rate still near-total",
+      "body": "hiddenscreen's book grew to 163 loans ($30,525) across 81 borrowers. Of its 131 now-matured loans only 5 have ever been repaid -- a 96.2% default rate, essentially unchanged from 96.1% yesterday despite the continued lending."
     },
     {
-      "title": "Closing in on loan #10,000",
-      "body": "The ledger now holds 9,799 loans -- within shouting distance of the 10,000 mark, with 19 more logged in the last 24 hours alone. At the recent pace, the milestone should land within the next couple of weeks."
+      "title": "Biggest loan on record: $15,000",
+      "body": "The largest loan ever logged on r/borrow is $15,000 from RogueDragon1 to ChoppinLords on Sep 8, 2026 -- more than double the next-largest loan ever ($6,000) -- and it was fully repaid within its 18-day term."
     }
   ]
 }
