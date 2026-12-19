@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-18T01:35:35Z",
-  "headline": "The platform's second-biggest loan ever -- $6,000 from 10thGroupA to brum21 -- just got flagged unpaid in the comments, 53 days past due, shattering a clean four-loan repayment history.",
+  "generated_at": "2026-12-19T01:32:38Z",
+  "headline": "The feed has gone completely dark -- zero new loans logged in over 35 hours, the longest gap on record, so every number below is frozen exactly where it stood yesterday.",
   "insights": [
     {
-      "title": "Platform's 2nd-biggest loan ever just went bad",
-      "body": "10thGroupA's $6,000 loan to brum21 from Jul 21, 2026 -- the second-largest loan ever logged on r/borrow -- was flagged as unpaid in a comment thread on Dec 17. It's now 53 days past its Oct 26 due date, breaking what had been a clean streak: brum21 repaid four earlier loans from the same lender (from $1,000 to $5,500) in as little as 4 days each."
+      "title": "Data pipeline flatlines after 35 hours of silence",
+      "body": "No new loan has posted since Dec 17, 7:35pm IST -- 35+ hours and counting as of this run. The platform's own health check has been red since loans dropped to 1-2 a day over the weekend and then fell to zero outright, versus a typical pace of ~20 a day. Every figure here reflects that Dec 17 snapshot, not fresh activity."
     },
     {
-      "title": "Weekly volume slide accelerates a 4th straight day",
-      "body": "This week's lending fell to $35,790 across 109 loans, down 26.5% from last week's $48,678 across 125 loans -- the fourth consecutive day the week-over-week decline has deepened (-5.5%, -9.0%, -22.3%, now -26.5%). Dec 17 itself logged just 9 new loans, the quietest day in over two weeks."
+      "title": "Volume slide finishes the job it started",
+      "body": "Daily loan counts had already been sliding (12, 16, 14, 16 for Dec 14-17) before cutting to 0 on both Dec 18 and Dec 19. Trailing-week volume is now $31,075 across 92 loans, down 29.7% in dollars and 23.3% in count from the prior week's $44,223 across 120 loans -- a decline that's now total rather than gradual."
     },
     {
-      "title": "Overdue pile's growth nearly triples overnight",
-      "body": "$894,566 of the $3,205,964 ever lent (27.9%) now sits unpaid past due, up $13,407 from yesterday's $881,159 -- more than 2.5x the prior day's $5,030 increase."
+      "title": "Overdue pile grows even with the feed dead",
+      "body": "$898,311 of the $3,205,964 ever lent (28.0%) now sits unpaid past due -- up $3,745 from yesterday's $894,566, purely from already-booked loans quietly crossing their due dates while no new data comes in. The backlog doesn't need new loans to keep getting worse."
     },
     {
-      "title": "hiddenscreen's default rate creeps to 96.3%",
-      "body": "hiddenscreen's book grew to 166 loans ($31,175) across 81 borrowers after 3 more loans went out today. Of its 134 matured loans, only 5 have ever been repaid -- a 96.3% default rate, up from 96.2% yesterday and 96.1% the day before, with no sign of the lender slowing down."
+      "title": "10,000th loan ETA slips to New Year's",
+      "body": "At 9,832 loans, the ledger is still 168 short of 10,000. But the trailing-week pace has now dropped to 13.1 loans/day (was 15.6 yesterday), pushing the projected milestone date from around Dec 29 out to roughly Jan 1, 2027 -- a four-day slip caused entirely by the outage, not demand."
     },
     {
-      "title": "The platform's busiest lender goes silent",
-      "body": "NoPersimmon7434's all-time tallies -- 816 loans, $156,499, 249 borrowers -- are identical to yesterday's: for once, r/borrow's most prolific lender by loan count wrote zero new loans in a full day. Its share of this week's lending slipped from 23.5% of loans to 20.2% as the quiet stretch rolled through the trailing window."
+      "title": "Platform's busiest lender: silence, now explained",
+      "body": "NoPersimmon7434 (816 loans, $156,499, 249 borrowers all-time) has gone a second straight day without a new loan -- but that's no longer a lender-specific story. Nobody on r/borrow has posted a loan in 35 hours; the whole platform went quiet at the same moment the scraper did."
     },
     {
-      "title": "10,000th loan pace slows to a crawl",
-      "body": "The ledger now holds 9,832 loans -- just 11 more than yesterday, half the prior day's +22 pace. At the trailing week's average of 15.6 loans/day, loan #10,000 (168 away) should land around Dec 29."
+      "title": "10thGroupA's $6,000 bad loan ages another day unresolved",
+      "body": "The brum21 loan flagged unpaid two days ago is now roughly 54 days past its Oct 26 due date, still showing no repayment signal in either the loan record or the comment flags -- one more day stuck with no movement."
     },
     {
-      "title": "A $23-average serial micro-borrower",
-      "body": "AffectionateFun4298 has taken out 55 loans totaling just $1,282 (avg $23) from only 3 lenders, mostly NoPersimmon7434. Of 51 matured loans, just 30 were repaid -- a 58.8% repayment rate, well below the platform's overall 74.6%."
+      "title": "hiddenscreen's default rate holds at 96.3%, frozen mid-streak",
+      "body": "166 loans ($31,175) across 81 borrowers, with only 5 of 134 matured loans ever repaid -- identical to yesterday since the lender, like everyone else, hasn't posted since the feed stopped. Worth re-checking the moment data resumes to see if the streak keeps climbing."
     }
   ]
 }
