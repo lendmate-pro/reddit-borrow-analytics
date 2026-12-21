@@ -1,8 +1,8 @@
 {
-  "checked_utc": 1797869849,
+  "checked_utc": 1797873447,
   "ok": false,
   "reasons": [
-    "No new loan has been recorded for 98 hours.",
+    "No new loan has been recorded for 99 hours.",
     "Only 0 loans in the last 24 hours, against a typical 20 a day."
   ]
 }
