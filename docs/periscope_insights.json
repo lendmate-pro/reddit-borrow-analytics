@@ -1,38 +1,34 @@
 {
-  "generated_at": "2026-12-20T01:36:02Z",
-  "headline": "The outage just extended itself past 59 hours -- a new high for the longest gap on record -- while $901,411 in old loans quietly aged into overdue status with nobody at the wheel.",
+  "generated_at": "2026-12-21T01:35:38Z",
+  "headline": "Lender hiddenscreen has made 166 loans and seen only 5 ever repaid -- a 97.0% default rate, more than three times the platform average, with $24,940 of it already past due.",
   "insights": [
     {
-      "title": "Outage grinds into its third day",
-      "body": "No new loan has posted since Dec 17, 2026 at 7:35pm IST -- 59.5 hours of silence as of this run, up from the 35 hours flagged yesterday. The platform's health check has stayed red the whole stretch, reporting zero loans in the last 24 hours against a typical pace of roughly 20/day."
+      "title": "One lender, a 97% default rate",
+      "body": "hiddenscreen has made 166 loans totaling $31,175, and only 5 have ever come back marked repaid -- a 97.0% default rate against the platform's 30.0% average. Of what's still owed, $24,940 across 131 loans is already sitting past its due date."
     },
     {
-      "title": "10,000-loan milestone slips to mid-January",
-      "body": "At 9,832 loans, the ledger needs 168 more to cross five figures. The trailing 7-day pace has collapsed to 7.9 loans/day as zero-activity days pile into the window, pushing the projected crossing date from around Jan 1, 2027 (per yesterday's run) out to roughly Jan 10, 2027 -- a 9-day slip in a single day."
+      "title": "Outage stretches into day 4",
+      "body": "No new loan has posted since Dec 17, 2026 at 7:35pm IST -- 83 hours of silence as of this run, up from the 59.5 hours flagged yesterday. The health check has stayed red the entire stretch, reporting zero loans in the last 24 hours against a typical pace of roughly 20/day."
     },
     {
-      "title": "Overdue pile grows without a single new loan",
-      "body": "$901,411 of the $3,205,964 ever lent (28.1%) now sits unpaid past its due date, up $3,100 from yesterday's $898,311 -- purely from already-booked loans quietly crossing their due dates while the feed stays dead."
+      "title": "Overdue pile tops $900k, still climbing alone",
+      "body": "$903,266 of the $3,205,964 ever lent (28.2%) now sits unpaid past due -- up $1,855 from yesterday's $901,411, entirely from 7 already-booked loans quietly aging into overdue status. Zero new loans have landed to offset it."
     },
     {
-      "title": "BCboneless, not NoPersimmon7434, is the real volume king",
-      "body": "1,487 loans worth $543,182 to 307 distinct borrowers -- 15.1% of all loans ever logged and 16.9% of all dollars lent, nearly double NoPersimmon7434's loan count. No other lender on r/borrow is within hailing distance."
+      "title": "10,000-loan milestone keeps sliding away",
+      "body": "At 9,832 loans, the ledger still needs 168 more to cross five figures. The trailing 7-day pace has fallen further to 7.4 loans/day (from 7.9 yesterday), pushing the projected crossing from around Jan 10, 2027 out to roughly Jan 12, 2027 -- a 2-day slip in a single day."
     },
     {
-      "title": "Half the dollar volume comes from five names",
-      "body": "Of 185 lenders who have ever posted a loan, the top 5 alone account for $1,641,624 -- 51.2% of every dollar lent on record. The top 10 control 68.4%. This market is far more concentrated than its size suggests."
+      "title": "The single largest unpaid loan: $6,000, 56 days late",
+      "body": "10thGroupA lent brum21 $6,000 on a 97-day term back on Jul 21, 2026. It's now 56 days past its due date and still unpaid -- the biggest overdue balance anywhere on the ledger."
     },
     {
-      "title": "Same deadbeats, flagged again and again",
-      "body": "531 distinct borrowers have been called out as unpaid in post comments, and 63 of them show up more than once. keenanmcooper and flames_harden top the list at 4 separate unpaid-flags each, filed by different lenders."
+      "title": "BCboneless's lead sits frozen, still untouchable",
+      "body": "With the market dead for 4 days, BCboneless's tally hasn't moved: 1,487 loans worth $543,182 to 307 distinct borrowers -- 15.1% of all loans and 16.9% of all dollars lent, still nearly double the next lender by volume."
     },
     {
-      "title": "NoPersimmon7434 lends big and snitches big",
-      "body": "The platform's #3 lender by volume (816 loans, $156,499, 249 borrowers) is also the single most prolific flagger of other people's unpaid debts, calling out 50 separate non-payers in comments -- more than any other user on the sub."
-    },
-    {
-      "title": "A $40 loan carried a 150.0% fee",
-      "body": "The highest fee rate on record belongs to a tiny $40, 7-day loan -- and it was repaid in full. Rates otherwise cluster tightly, with a 20.0% median and 20.8% mean across the 5,035 loans (51.2% of all loans) where a fee was even quoted."
+      "title": "Half the dollar volume, five names",
+      "body": "Of 185 lenders who have ever posted a loan, the top 5 alone account for $1,641,624 -- 51.2% of every dollar lent on record. The top 10 control 68.4%. The outage hasn't changed that concentration; it's just frozen it in place."
     }
   ]
 }
