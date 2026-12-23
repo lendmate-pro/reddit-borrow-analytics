@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-22T01:32:56Z",
-  "headline": "Both data pipelines went dark within 47 minutes of each other on Dec 17, 2026 -- and after 107 hours of silence, the 10,000-loan milestone's projected date just slid a full week in a single day, to Jan 19, 2027.",
+  "generated_at": "2026-12-23T01:35:27Z",
+  "headline": "The 10,000-loan milestone's projected date exploded from Jan 19 to Feb 17, 2027 in a single day -- and in about 36 hours the trailing-pace math itself breaks as the whole 7-day window goes dark.",
   "insights": [
     {
-      "title": "Two pipelines died within 47 minutes of each other",
-      "body": "The last loan post landed Dec 17, 2026 at 7:35pm IST; the last unpaid-flag comment was scraped just 47 minutes later. Both feeds have now been silent for 107 hours straight, up from 83 yesterday, with the health check red the entire stretch."
+      "title": "Milestone math is breaking down in real time",
+      "body": "Trailing 7-day pace fell to just 3.0 loans/day, down from 5.9 yesterday, stretching the projected date for loan #10,000 from Jan 19 to Feb 17, 2027 -- a 29-day slip in a single day. In about 36 hours, on Dec 24, 2026, the last active day (Dec 17) finally drops outside the 7-day window entirely, and the pace metric hits zero."
     },
     {
-      "title": "10,000-loan milestone just slid a week in a day",
-      "body": "Trailing 7-day pace cratered to 5.9 loans/day, down from 7.4 yesterday, as the outage drags the average down with every zero-loan day. The projected crossing for loan #10,000 slipped from roughly Jan 12 to Jan 19, 2027 -- a much sharper slide than yesterday's 2-day slip."
+      "title": "Six days of total silence, and counting",
+      "body": "Both the loan feed and the unpaid-flag feed have now been dead for 131 hours (5.5 days) straight, up from 107 yesterday. The last loan posted Dec 17, 2026 at 7:35pm IST; the last unpaid-flag comment landed 47 minutes after that, and neither has moved since."
     },
     {
-      "title": "Overdue pile grew $3,030 with zero new loans",
-      "body": "$906,296 of the $3,205,964 ever lent (28.3%) now sits unpaid past due, up from $903,266 yesterday. Every dollar of that increase came from 8 already-booked loans quietly aging past their due date overnight -- there were no new originations to offset it."
+      "title": "Overdue pile keeps aging up with zero new loans",
+      "body": "$910,251 of the $3,205,964 ever lent (28.4%) now sits unpaid past its due date, up $3,955 in the last 24 hours as 10 already-booked loans quietly crossed their due date. There were no new originations to offset it."
     },
     {
-      "title": "hiddenscreen's default pile is still growing on autopilot",
-      "body": "Even with the market frozen, two more of hiddenscreen's unrepaid loans ($100 and $200) tipped into overdue status in the last 24 hours, pushing its overdue balance to $25,240. The lender's 166 loans still carry a 97.0% default rate, more than 3x the platform's 30.0% average."
+      "title": "AngryCowArmy has a perfect record -- a perfectly bad one",
+      "body": "All 27 of AngryCowArmy's loans, worth $16,000, are unrepaid -- a flat 100.0% default rate, even worse than serial offender hiddenscreen's 97.0%. Among lenders with 20+ loans on the books, it's the single worst track record, full stop."
     },
     {
-      "title": "The comment-flag signal tells a different story",
-      "body": "608 unpaid-flags have been spotted in comments across the ledger's history, $162,411 of it in flagged USD amounts. Only 89 of the 531 flagged borrowers (16.8%) also show up with an unrepaid loan in the structured data -- the two signals mostly disagree about who's actually bad for it."
+      "title": "hiddenscreen's overdue pile ticked up again",
+      "body": "One more of hiddenscreen's unrepaid loans ($300) aged into overdue status in the last 24 hours, pushing its overdue balance to $25,540. The lender's 166 loans still carry a 97.0% default rate, more than 3x the platform's 30.0% average."
     },
     {
-      "title": "NoPersimmon7434 is the most vocal about getting stiffed",
-      "body": "NoPersimmon7434 has flagged 50 separate unpaid-loan comments, nearly double the next most vocal lender, 10thGroupA, at 34. That's on top of being a top-5 lender by volume in its own right, with 816 loans worth $156,499 funded."
+      "title": "Ten lenders run two-thirds of the market",
+      "body": "Just 10 of the platform's 185 distinct lenders account for 63.1% of all loans and 68.4% of the $3.21M ever lent. BCboneless alone is still the single biggest, frozen at 1,487 loans ($543,182) for a 6th straight day since the outage began."
     },
     {
-      "title": "BCboneless's lead sits frozen for a 5th straight day",
-      "body": "With the market dead for over 4 days now, BCboneless's tally hasn't moved: 1,487 loans worth $543,182 to 307 distinct borrowers -- 15.1% of all loans and 16.9% of all dollars lent, still nearly double the next lender by volume."
+      "title": "The two signals still don't agree on who's bad",
+      "body": "608 unpaid-flags have been spotted in comments ($162,411 in flagged USD amounts), but only 89 of the 531 flagged borrowers (16.8%) also show up as unrepaid in the structured loan data. NoPersimmon7434 remains the most vocal flagger, with 50 flagged comments."
     }
   ]
 }
