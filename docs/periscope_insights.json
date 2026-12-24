@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-23T01:35:27Z",
-  "headline": "The 10,000-loan milestone's projected date exploded from Jan 19 to Feb 17, 2027 in a single day -- and in about 36 hours the trailing-pace math itself breaks as the whole 7-day window goes dark.",
+  "generated_at": "2026-12-24T01:35:05Z",
+  "headline": "The 7-day pace metric that cratered from 5.9 to 3.0 loans/day yesterday now sits at 1.1 and later today, around 7:35pm IST, the last active day ages fully out of the window -- pace hits zero and the 10,000-loan ETA goes from 'next month' to mathematically undefined.",
   "insights": [
     {
-      "title": "Milestone math is breaking down in real time",
-      "body": "Trailing 7-day pace fell to just 3.0 loans/day, down from 5.9 yesterday, stretching the projected date for loan #10,000 from Jan 19 to Feb 17, 2027 -- a 29-day slip in a single day. In about 36 hours, on Dec 24, 2026, the last active day (Dec 17) finally drops outside the 7-day window entirely, and the pace metric hits zero."
+      "title": "The milestone clock breaks for good today",
+      "body": "Trailing 7-day pace has collapsed further to 1.1 loans/day, down from 3.0 yesterday and 5.9 the day before. Around 7:35pm IST today, Dec 24, 2026, the last active day (Dec 17) finally drops completely outside the 7-day window, so the pace -- and any projected date for loan #10,000, still 168 away -- has no real answer left."
     },
     {
-      "title": "Six days of total silence, and counting",
-      "body": "Both the loan feed and the unpaid-flag feed have now been dead for 131 hours (5.5 days) straight, up from 107 yesterday. The last loan posted Dec 17, 2026 at 7:35pm IST; the last unpaid-flag comment landed 47 minutes after that, and neither has moved since."
+      "title": "A full week of total silence, on the nose",
+      "body": "Both the loan feed and the unpaid-flag feed have now been dead for exactly 155.5 hours, a full 7 calendar days since the last loan posted Dec 17, 2026 at 7:35pm IST. The last unpaid-flag comment landed 47 minutes after that loan and nothing has moved in either feed since."
     },
     {
-      "title": "Overdue pile keeps aging up with zero new loans",
-      "body": "$910,251 of the $3,205,964 ever lent (28.4%) now sits unpaid past its due date, up $3,955 in the last 24 hours as 10 already-booked loans quietly crossed their due date. There were no new originations to offset it."
+      "title": "90.5% of loans with a known term are now overdue",
+      "body": "Of the 2,648 unrepaid loans where duration is actually recorded, 2,396 have passed their due date -- a 90.5% overdue rate within that group. Eleven more loans ($5,940) aged into overdue in the last 24 hours alone, pushing total overdue principal to $916,191, or 28.6% of the $3,205,964 ever lent, entirely from the existing backlog since nothing new is originating."
     },
     {
-      "title": "AngryCowArmy has a perfect record -- a perfectly bad one",
-      "body": "All 27 of AngryCowArmy's loans, worth $16,000, are unrepaid -- a flat 100.0% default rate, even worse than serial offender hiddenscreen's 97.0%. Among lenders with 20+ loans on the books, it's the single worst track record, full stop."
+      "title": "A 102.6% fee loan is still sitting unpaid",
+      "body": "Only 4 of the platform's 9,832 loans ever charged a triple-digit fee, and one of them -- beardogmanpigthing's $1,000, 25-day loan at 102.6% -- is still unrepaid. That fits the lender's pattern: 33 of its 42 loans (78.6%) have gone bad, well above the platform's 30.0% default rate."
     },
     {
-      "title": "hiddenscreen's overdue pile ticked up again",
-      "body": "One more of hiddenscreen's unrepaid loans ($300) aged into overdue status in the last 24 hours, pushing its overdue balance to $25,540. The lender's 166 loans still carry a 97.0% default rate, more than 3x the platform's 30.0% average."
+      "title": "The default leaderboard hasn't budged, and one pile grew",
+      "body": "AngryCowArmy still owns a flat 100.0% default rate across all 27 of its loans ($16,000), and hiddenscreen's 97.0% default rate across 166 loans remains the worst among high-volume lenders. hiddenscreen's overdue balance specifically ticked up another $450 in the last 24 hours, to $25,990."
     },
     {
-      "title": "Ten lenders run two-thirds of the market",
-      "body": "Just 10 of the platform's 185 distinct lenders account for 63.1% of all loans and 68.4% of the $3.21M ever lent. BCboneless alone is still the single biggest, frozen at 1,487 loans ($543,182) for a 6th straight day since the outage began."
+      "title": "Market concentration is frozen along with everything else",
+      "body": "The same 10 of 185 lenders still account for 63.1% of all loans and 68.4% of the $3.21M lent, with BCboneless alone unchanged at 1,487 loans ($543,182) for a 7th straight day since the outage began."
     },
     {
-      "title": "The two signals still don't agree on who's bad",
-      "body": "608 unpaid-flags have been spotted in comments ($162,411 in flagged USD amounts), but only 89 of the 531 flagged borrowers (16.8%) also show up as unrepaid in the structured loan data. NoPersimmon7434 remains the most vocal flagger, with 50 flagged comments."
+      "title": "The two default signals still don't agree",
+      "body": "608 unpaid-flag comments ($162,411 in flagged USD) name 531 distinct borrowers, but only 89 of them (16.8%) also show up as unrepaid in the structured loan data. NoPersimmon7434 remains the most vocal flagger with 50 flagged comments, unchanged from yesterday."
     }
   ]
 }
