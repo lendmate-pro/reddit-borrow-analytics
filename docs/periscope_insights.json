@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-25T01:33:37Z",
-  "headline": "The trailing 7-day lending pace has officially hit zero -- exactly the collapse flagged yesterday -- as the feed sits dead for its 8th straight day since Dec 17, 2026.",
+  "generated_at": "2026-12-26T01:34:01Z",
+  "headline": "The outage is now in its 9th straight day with zero new loans, and the overdue backlog has quietly grown another $5,330 purely from the clock running out on old loans.",
   "insights": [
     {
-      "title": "Pace hits zero, right on schedule",
-      "body": "The trailing 7-day window now contains zero loans -- the last active day, Dec 17, finally aged fully out of range as forecast. Pace has gone 5.9 to 3.0 to 1.1 to 0.0 loans/day over four straight days, and with 168 loans still needed for #10,000, there is no longer a mathematically defined ETA at all."
+      "title": "9th straight day of total silence",
+      "body": "203.5 hours (8.5 days) since the last loan posted -- OMGaNerd's $320 loan on Dec 17, 2026 at 7:35pm IST. Both the loan feed and the unpaid-flag comment feed have now been dead for over a week, with zero new entries in either on any of the last 8 full days."
     },
     {
-      "title": "Both feeds now silent for 7.5 days",
-      "body": "The loan feed and the unpaid-flag feed have been dead for 179.4 hours straight, since the last loan posted Dec 17, 2026 at 7:35pm IST and the last flag comment landed 47 minutes later. This is the 8th consecutive day with zero new activity on either signal."
+      "title": "Overdue backlog still climbing on autopilot",
+      "body": "91.3% of unrepaid loans with a known term (2,417 of 2,648) are now overdue, up from 91.0% yesterday. That's 8 more loans worth $5,330 that crossed their due date in the last 24 hours alone -- total overdue principal now stands at $925,811, or 28.9% of the $3,205,964 ever lent."
     },
     {
-      "title": "Overdue backlog keeps swelling on its own",
-      "body": "91.0% of unrepaid loans with a known term (2,409 of 2,648) are now overdue, up from 90.5% yesterday -- 13 more loans worth $4,290 aged past their due date in the last 24 hours alone, purely from the clock running since nothing new is originating. Total overdue principal is now $920,481, or 28.7% of the $3,205,964 ever lent on the platform."
+      "title": "No ETA for loan #10,000",
+      "body": "168 loans still needed to hit the 10,000 mark, and the trailing 7-day pace has sat at exactly 0.0 loans/day for two days running. With no originations at all, the milestone has no mathematically defined arrival date until the feed restarts."
     },
     {
       "title": "A 102.6% fee loan is still unpaid",
-      "body": "beardogmanpigthing's $1,000, 25-day loan at 102.6% fee remains unrepaid, one of only 4 loans in the platform's history to charge a fee over 100%. That lender's own book is rotten well beyond that one loan: 33 of its 42 loans (78.6%) have defaulted, more than double the platform-wide 30.0% default rate."
+      "body": "beardogmanpigthing's $1,000, 25-day loan at 102.6% fee remains unrepaid -- one of only 4 loans in platform history to charge a fee over 100%. That lender's book is rotten well beyond this loan: 33 of its 42 loans (78.6%) have defaulted, more than double the platform-wide 30.0% default rate."
     },
     {
-      "title": "Worst defaulters haven't moved an inch",
-      "body": "AngryCowArmy still owns a perfect 100.0% default rate across all 27 of its loans ($16,000), and hiddenscreen's 161 of 166 loans (97.0%) remain unrepaid -- the two worst records among lenders with 20+ loans. hiddenscreen's overdue balance ticked up another $150 in the last day, to $26,140."
+      "title": "Worst defaulters unchanged, still terrible",
+      "body": "AngryCowArmy holds a perfect 100.0% default rate across all 27 of its loans ($16,000), and hiddenscreen sits at 161 of 166 loans unrepaid (97.0%) with $26,140 in overdue principal -- the two worst records among lenders with 20+ loans, both static since the outage began."
     },
     {
-      "title": "Concentration frozen at the same 10 names",
-      "body": "The same 10 of 185 lenders still account for 63.1% of all 9,832 loans and 68.4% of the $3.21M lent, with BCboneless unchanged at 1,487 loans ($543,182). That lineup hasn't shifted by a single loan since the outage began 8 days ago."
+      "title": "Same 10 lenders still run the show",
+      "body": "10 of 185 lenders account for 63.1% of all 9,832 loans and 68.4% of the $3.21M lent, led by BCboneless at 1,487 loans ($543,182). That lineup hasn't changed by a single loan in 9 days."
     },
     {
-      "title": "The two default signals still disagree",
-      "body": "608 unpaid-flag comments ($162,411 flagged) name 531 distinct borrowers, but only 89 of them (16.8%) also show up as unrepaid in the structured loan data -- a gap that hasn't budged while the feed is dead. NoPersimmon7434 remains the most vocal flagger with 50 comments, unchanged."
+      "title": "Two default signals, still 83% apart",
+      "body": "608 unpaid-flag comments ($162,411 flagged in USD) name 531 distinct borrowers, but only 89 of them (16.8%) also show up as unrepaid in the structured loan data. NoPersimmon7434 remains the most vocal flagger with 50 comments, a number that hasn't moved since the comment feed went quiet too."
     }
   ]
 }
