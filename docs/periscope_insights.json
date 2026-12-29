@@ -1,34 +1,38 @@
 {
-  "generated_at": "2026-12-28T01:33:27Z",
-  "headline": "The r/borrow loan feed just set a new record for silence -- 251 hours (10.5 days) since the last loan is now the longest gap ever logged, even as the hourly dashboard job keeps running fine.",
+  "generated_at": "2026-12-29T01:32:46Z",
+  "headline": "r/borrow's loan drought just blew past its own all-time record again -- 275 hours (11.5 days) with zero new loans, now more than two days clear of the previous record gap.",
   "insights": [
     {
-      "title": "Longest dry spell on record, now official",
-      "body": "The gap since OMGaNerd's $320 loan on Dec 17, 2026 has stretched to 251 hours (10.5 days), with zero new loans in the last 24 hours against a typical pace of 18-19 a day. That beats the previous record gap of 218 hours by more than a full day -- the longest stretch without a loan since this tracker began."
+      "title": "Drought hits 11.5 days, smashes old record by 2+ days",
+      "body": "No loan has posted in 275 hours (11.5 days) -- the stretch since OMGaNerd's $320 loan to Trick-Site-442 on Dec 17, 2026. That's now roughly 57 hours past the previous all-time gap of 218.5 hours set in October, against a typical pace of about 20 loans a day over the prior two months."
     },
     {
-      "title": "It's the subreddit that's quiet, not the pipeline",
-      "body": "Yesterday's read worried the dashboard job itself had stalled. It hasn't: the hourly automation is still running, and its own health check is actively flagging the drought (\"no new loan recorded for 251 hours\"). The freeze is upstream in actual Reddit lending activity, not in the infrastructure reading it."
+      "title": "Pipeline's fine, the subreddit just isn't posting",
+      "body": "Zero loans logged in the last 7 days and the last 24 hours alike. The hourly tracker job itself is still running on schedule -- this is a real freeze in r/borrow activity, not a broken scraper."
     },
     {
-      "title": "Overdue backlog resumed climbing",
-      "body": "After holding flat yesterday, the overdue count ticked back up to 2,422 loans worth $928,771 (29.0% of the $3,205,964 ever lent), from 2,417 loans / $925,811 (28.9%). The next loan due to lapse -- BCboneless's $250 loan to Embarrassed-Bad-3118 -- comes due later today at 8:47am IST."
+      "title": "History says silences end in a burst",
+      "body": "The two prior longest gaps -- 218.5 hours in October and 130 hours in September -- each ended with a single day dumping 166 and 176 loans onto the ledger. If that pattern holds, whenever this drought breaks, expect a backlog to land all at once rather than a slow trickle."
     },
     {
-      "title": "168 loans from 10,000, no arrival in sight",
-      "body": "9,832 loans sit on record, still 168 short of the milestone, with the trailing 7-day origination pace at 0.0 loans/day. At that pace there is no projected date for crossing 10,000."
+      "title": "Overdue pile keeps growing even with no new loans",
+      "body": "2,432 loans worth $933,491 (29.1% of all $3,205,964 ever lent) are now overdue, up from 2,422 loans / $928,771 (29.0%) yesterday -- the backlog ages even while the loan count stands still. Next to lapse: hiddenscreen's $300 loan to Andy_7071, due around 8:30am IST today, notable since hiddenscreen already carries a 97.0% default rate (161 of 166 loans unpaid)."
     },
     {
-      "title": "A $40 loan still holds the all-time rate record",
-      "body": "Apprehensive-One-586's $40 loan to Clarkelthekat at 150.0% fee remains the highest rate ever recorded on the platform -- and it was repaid in full. Of the 4 loans ever charging over 100%, 2 were repaid (150.0%, 138.4%) and 2 are still outstanding (128.6%, 102.6%)."
+      "title": "10,000 loans still 168 away, no ETA",
+      "body": "The ledger sits at 9,832 loans with a 7-day origination pace of 0.0 loans/day. At the current rate there's no projected date for crossing the 10,000 mark."
     },
     {
-      "title": "Lending stays concentrated among a handful of names",
-      "body": "The same 10 of 185 lenders account for 63.1% of all 9,832 loans and 68.4% of the $3,205,964 lent, led by BCboneless at 1,487 loans. AngryCowArmy still carries a perfect 100.0% default rate (27/27 loans), and hiddenscreen sits at 97.0% unrepaid (161/166)."
+      "title": "$40 loan still owns the all-time rate record",
+      "body": "Apprehensive-One-586's $40 loan to Clarkelthekat at 150.0% remains the highest fee ever logged, and it was repaid in full. Of 4 loans ever charging over 100%, 2 were repaid (150.0%, 138.4%) and 2 remain outstanding (128.6%, 102.6%)."
     },
     {
-      "title": "Comment-flagged defaults barely overlap the ledger",
-      "body": "608 unpaid-flag comments name 531 distinct borrowers totaling $162,411 in flagged USD loans, but only 89 of them (16.8%) also show up as formally unrepaid in the loan ledger. NoPersimmon7434 remains the most active flagger with 50 comments."
+      "title": "Same 10 lenders still run the board",
+      "body": "10 of 185 lenders account for 63.1% of all 9,832 loans and 68.4% of the $3,205,964 lent, led by BCboneless's 1,487 loans. AngryCowArmy holds a perfect 100.0% default rate across 27 loans, with hiddenscreen close behind at 97.0% (161 of 166)."
+    },
+    {
+      "title": "Even the comment-flag data has gone quiet",
+      "body": "608 unpaid-flag comments naming 531 borrowers and $162,411 in flagged loans haven't moved either -- only 89 of them (16.8%) overlap with formally unrepaid loans. NoPersimmon7434 is still the top flagger with 50 comments, unchanged since the freeze began."
     }
   ]
 }
