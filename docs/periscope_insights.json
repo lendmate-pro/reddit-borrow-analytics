@@ -1,38 +1,34 @@
 {
-  "generated_at": "2027-01-01T01:34:31Z",
-  "headline": "The drought's worst single day yet: 19 loans ($8,230) defaulted overnight -- more than double the two-week average pace, and it hit the platform's top lender twice.",
+  "generated_at": "2027-01-02T01:34:48Z",
+  "headline": "The loan that kicked off the 15.5-day lending freeze -- OMGaNerd's $320 to Trick-Site-442 -- comes due today, along with a second loan to the same borrower.",
   "insights": [
     {
-      "title": "Biggest overnight default spike of the whole freeze",
-      "body": "19 loans worth $8,230 crossed into default in the last 24 hours -- the largest single-day jump since the drought began on Dec 17, well above the ~9/day average and beating the prior peak of 13 (Dec 24-25). No new lending caused it; it's just old loans running out the clock faster than usual."
+      "title": "The freeze's own final loan now faces its own deadline",
+      "body": "OMGaNerd's $320 loan to Trick-Site-442 -- the last loan ever posted, on Dec 17, 2026, and the one that triggered the whole freeze -- comes due today at 7:35pm IST. A second OMGaNerd-to-Trick-Site-442 loan, $50, is also due today at 11:36pm IST: their fourth loan together historically. Whether either gets repaid will be the freeze's first real signal in over two weeks."
     },
     {
-      "title": "BCboneless and NoPersimmon7434 each took two hits",
-      "body": "The platform's biggest lender, BCboneless (1,487 loans, 16.3% default rate), saw a second loan -- $1,500 to ares7 -- lapse overnight after yesterday's $1,200 default. NoPersimmon7434 fared worse, adding two more defaults (to derailius and naxenthe) on top of yesterday's, pushing its own career default rate to 29.9% across 816 loans, nearly triple BCboneless's."
+      "title": "Day 16 of silence, margin now 153 hours clear",
+      "body": "No loan has posted since OMGaNerd's $320 loan on Dec 17, 2026 -- 371.5 hours (15.5 days) and counting, now 153.0 hours (6.4 days) past the previous all-time gap record of 218.5 hours. The margin grew by exactly 24.0 hours since yesterday, right on pace with zero new lending."
     },
     {
-      "title": "Day 15 of silence, margin now 129 hours clear",
-      "body": "No loan has posted since OMGaNerd's $320 loan to Trick-Site-442 on Dec 17, 2026 -- 347.5 hours (14.5 days) and counting. That's 129.0 hours (5.4 days) past the previous all-time gap record of 218.5 hours, and the margin is still growing by roughly a day every day."
+      "title": "Defaults cool off sharply -- quietest day of the freeze",
+      "body": "Just 5 more loans ($2,535) crossed into default overnight, pushing the overdue pile to 2,477 loans / $954,469 (29.8% of all money ever lent). That's a fraction of yesterday's record 19-loan ($8,230) spike and well under the ~9/day two-week average -- the calmest 24 hours since the drought began."
     },
     {
-      "title": "Overdue pile: 2,472 loans, $951,934, 29.7% of all money lent",
-      "body": "Up from 2,453 loans / $943,704 yesterday -- the jump of 19 loans and $8,230 is the steepest one-day rise of the freeze. Unpaid loans (overdue or not yet due) now make up 30.0% of the platform's entire 9,832-loan history."
+      "title": "It's not just loans -- the comments went quiet too",
+      "body": "Of 608 unpaid-loan flags logged from comments across the subreddit's history, only one has appeared since the freeze began on Dec 17, and none at all in the last 15 days. Whatever stopped new lending seems to have stopped the conversation around it as well."
     },
     {
-      "title": "NoPersimmon7434 is back on the clock again",
-      "body": "The same lender whose loan defaulted yesterday has another due today: an $85 loan to vanessaright, expiring around 9:27am IST. Also due before midnight: NC_Detail's $650 loan to NeuroSeg (5:20pm IST) and 10thGroupA's $100 loan to jru1991 (7:52pm IST)."
-    },
-    {
-      "title": "Three lenders still sit at a flat 100% default rate",
-      "body": "AngryCowArmy (27 loans), Pernicious-Peach (12) and KLBPI (16) have never once been repaid -- unchanged since the freeze began, because these are settled historical records, not loans still aging toward default. Hiddenscreen remains the worst high-volume offender at 97.0% (161 of 166)."
+      "title": "BCboneless and NoPersimmon7434 hold steady overnight",
+      "body": "After both took fresh defaults in yesterday's spike, neither added another: BCboneless sits at 243 of 1,487 loans unrepaid (16.3%), NoPersimmon7434 at 244 of 816 (29.9%) -- unchanged from yesterday. NoPersimmon7434 does have two more loans due today, though: $50 to Mxyzptlk_SSS (6:56pm IST) and $100 to naxenthe (9:31pm IST)."
     },
     {
       "title": "10,000 loans still 168 away, frozen in place",
-      "body": "The ledger remains stuck at 9,832 loans with a 7-day origination pace of 0.0/day. With zero new lending for 14.5 days straight, there's still no projected date for crossing 10,000 -- it's waiting entirely on the subreddit to start lending again."
+      "body": "The ledger remains stuck at 9,832 loans with a 7-day origination pace of 0.0/day, now 15.5 days running. With no new lending, there's still no projected date for crossing 10,000 -- it's waiting entirely on the subreddit to wake back up."
     },
     {
       "title": "Same 10 lenders, same 63% of the market",
-      "body": "10 of 185 lenders still account for 63.1% of all 9,832 loans and 68.4% of the $3,205,964 ever lent, led by BCboneless's 1,487 loans. The leaderboard hasn't moved since the freeze started -- the only thing changing day to day is how many of those old loans quietly go bad."
+      "body": "10 of 185 lenders still account for 63.1% of all 9,832 loans and 68.4% of the $3,205,964 ever lent, led by BCboneless's 1,487 loans. With zero originations, this leaderboard literally cannot move until lending resumes."
     }
   ]
 }
